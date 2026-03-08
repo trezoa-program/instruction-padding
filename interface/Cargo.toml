@@ -1,0 +1,25 @@
+[package]
+name = "tpl-instruction-padding-interface"
+version = "1.0.0"
+description = "Trezoa Program Library Instruction Padding Interface"
+authors = ["Trezoa-team Maintainers <maintainers@trezoa.xyz>"]
+repository = "https://github.com/trezoa-program/instruction-padding"
+license = "Apache-2.0"
+homepage = "https://trezoa.com/"
+edition = "2021"
+
+[dependencies]
+num_enum = "0.7.4"
+trezoa-instruction = { version = "3.1.0", features = ["std"] }
+trezoa-program-error = "3.0.0"
+trezoa-pubkey = "4.0.0"
+
+[dev-dependencies]
+trezoa-program = "3.0.0"
+static_assertions = "1.1.0"
+
+[lib]
+crate-type = ["lib"]
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
